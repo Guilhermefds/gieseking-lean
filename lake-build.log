@@ -1,0 +1,1904 @@
+⚠ [8009/8047] Built Gieseking.Swierczkowski (76s)
+warning: Gieseking/Swierczkowski.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:17:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:21:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:23:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:24:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:26:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:27:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Gieseking/Swierczkowski.lean:34:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:77:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:100:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:105:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:189:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:211:4: `simp [giroX, Matrix.mul_apply, Fin.sum_univ_three, Real.cos_neg, Real.sin_neg]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Gieseking/Swierczkowski.lean:211:4: Try this:
+  [apply] simp only [Fin.mk_one, Fin.isValue, one_apply_eq]
+info: Gieseking/Swierczkowski.lean:212:4: `first
+| ring1
+| linear_combination Real.cos_sq_add_sin_sq θ
+| linear_combination Real.sin_sq_add_cos_sq θ`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 211!
+warning: Gieseking/Swierczkowski.lean:211:4: `simp [giroX, Matrix.mul_apply, Fin.sum_univ_three, Real.cos_neg, Real.sin_neg]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Gieseking/Swierczkowski.lean:211:4: Try this:
+  [apply] simp only [Fin.mk_one, Fin.isValue, Fin.reduceFinMk, ne_eq, Fin.reduceEq, not_false_eq_true, one_apply_ne]
+info: Gieseking/Swierczkowski.lean:212:4: `first
+| ring1
+| linear_combination Real.cos_sq_add_sin_sq θ
+| linear_combination Real.sin_sq_add_cos_sq θ`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 211!
+warning: Gieseking/Swierczkowski.lean:211:4: `simp [giroX, Matrix.mul_apply, Fin.sum_univ_three, Real.cos_neg, Real.sin_neg]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Gieseking/Swierczkowski.lean:211:4: Try this:
+  [apply] simp only [Fin.reduceFinMk, Fin.mk_one, Fin.isValue, ne_eq, Fin.reduceEq, not_false_eq_true, one_apply_ne]
+info: Gieseking/Swierczkowski.lean:212:4: `first
+| ring1
+| linear_combination Real.cos_sq_add_sin_sq θ
+| linear_combination Real.sin_sq_add_cos_sq θ`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 211!
+warning: Gieseking/Swierczkowski.lean:211:4: `simp [giroX, Matrix.mul_apply, Fin.sum_univ_three, Real.cos_neg, Real.sin_neg]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Gieseking/Swierczkowski.lean:211:4: Try this:
+  [apply] simp only [Fin.reduceFinMk, Fin.isValue, one_apply_eq]
+info: Gieseking/Swierczkowski.lean:212:4: `first
+| ring1
+| linear_combination Real.cos_sq_add_sin_sq θ
+| linear_combination Real.sin_sq_add_cos_sq θ`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 211!
+warning: Gieseking/Swierczkowski.lean:212:66: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Gieseking/Swierczkowski.lean:212:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:212:66: Unused tactic linter: `linear_combination Real.sin_sq_add_cos_sq θ` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Gieseking/Swierczkowski.lean:217:4: `simp [giroZ, Matrix.mul_apply, Fin.sum_univ_three, Real.cos_neg, Real.sin_neg]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Gieseking/Swierczkowski.lean:217:4: Try this:
+  [apply] simp only [Fin.zero_eta, Fin.isValue, one_apply_eq]
+info: Gieseking/Swierczkowski.lean:218:4: `first
+| ring1
+| linear_combination Real.cos_sq_add_sin_sq θ
+| linear_combination Real.sin_sq_add_cos_sq θ`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 217!
+warning: Gieseking/Swierczkowski.lean:217:4: `simp [giroZ, Matrix.mul_apply, Fin.sum_univ_three, Real.cos_neg, Real.sin_neg]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Gieseking/Swierczkowski.lean:217:4: Try this:
+  [apply] simp only [Fin.zero_eta, Fin.isValue, Fin.mk_one, ne_eq, zero_ne_one, not_false_eq_true, one_apply_ne]
+info: Gieseking/Swierczkowski.lean:218:4: `first
+| ring1
+| linear_combination Real.cos_sq_add_sin_sq θ
+| linear_combination Real.sin_sq_add_cos_sq θ`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 217!
+warning: Gieseking/Swierczkowski.lean:217:4: `simp [giroZ, Matrix.mul_apply, Fin.sum_univ_three, Real.cos_neg, Real.sin_neg]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Gieseking/Swierczkowski.lean:217:4: Try this:
+  [apply] simp only [Fin.mk_one, Fin.isValue, Fin.zero_eta, ne_eq, one_ne_zero, not_false_eq_true, one_apply_ne]
+info: Gieseking/Swierczkowski.lean:218:4: `first
+| ring1
+| linear_combination Real.cos_sq_add_sin_sq θ
+| linear_combination Real.sin_sq_add_cos_sq θ`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 217!
+warning: Gieseking/Swierczkowski.lean:217:4: `simp [giroZ, Matrix.mul_apply, Fin.sum_univ_three, Real.cos_neg, Real.sin_neg]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Gieseking/Swierczkowski.lean:217:4: Try this:
+  [apply] simp only [Fin.mk_one, Fin.isValue, one_apply_eq]
+info: Gieseking/Swierczkowski.lean:218:4: `first
+| ring1
+| linear_combination Real.cos_sq_add_sin_sq θ
+| linear_combination Real.sin_sq_add_cos_sq θ`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 217!
+warning: Gieseking/Swierczkowski.lean:218:66: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Gieseking/Swierczkowski.lean:218:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:218:66: Unused tactic linter: `linear_combination Real.sin_sq_add_cos_sq θ` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Gieseking/Swierczkowski.lean:235:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:254:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:261:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:262:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:294:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:300:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:309:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:319:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:324:2: Unused tactic linter: there are no goals left for `try ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Gieseking/Swierczkowski.lean:326:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:330:2: Unused tactic linter: there are no goals left for `try ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Gieseking/Swierczkowski.lean:347:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:370:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Swierczkowski.lean:386:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: Gieseking/Swierczkowski.lean:391:0: 'Swierczkowski.giros_nao_voltam' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/Swierczkowski.lean:392:0: 'Swierczkowski.swierczkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/Swierczkowski.lean:393:0: 'Swierczkowski.livre_se_cos_transcendental' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8010/8047] Ran Gieseking.Swierczkowski:irArts
+⚠ [8011/8047] Built Gieseking.SerieDoTres (100s)
+warning: Gieseking/SerieDoTres.lean:10:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieDoTres.lean:12:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieDoTres.lean:13:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieDoTres.lean:14:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieDoTres.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieDoTres.lean:16:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieDoTres.lean:18:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieDoTres.lean:19:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieDoTres.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Gieseking/SerieDoTres.lean:108:30: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Gieseking/SerieDoTres.lean:112:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Gieseking/SerieDoTres.lean:121:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: Gieseking/SerieDoTres.lean:128:0: 'SerieDoTres.L3_converge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/SerieDoTres.lean:129:0: 'SerieDoTres.G_um_ou_outro' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/SerieDoTres.lean:130:0: 'SerieDoTres.G_nao_os_dois' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/SerieDoTres.lean:131:0: 'SerieDoTres.G_transcendental_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/SerieDoTres.lean:132:0: 'SerieDoTres.G_racional_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/SerieDoTres.lean:133:0: 'SerieDoTres.menos_um_doze_por_bernoulli' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/SerieDoTres.lean:134:0: 'SerieDoTres.menos_um_doze_pelo_espelho' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/SerieDoTres.lean:135:0: 'SerieDoTres.espelho_de_zeta_tres' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8012/8047] Ran Gieseking.SerieDoTres:irArts
+⚠ [8013/8047] Built Gieseking.FimDeR4 (24s)
+warning: Gieseking/FimDeR4.lean:10:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/FimDeR4.lean:11:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/FimDeR4.lean:12:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/FimDeR4.lean:13:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/FimDeR4.lean:14:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/FimDeR4.lean:21:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/FimDeR4.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Gieseking/FimDeR4.lean:45:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/FimDeR4.lean:69:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/FimDeR4.lean:77:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: Gieseking/FimDeR4.lean:94:0: 'FimDeR4.fim_de_R4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/FimDeR4.lean:95:0: 'FimDeR4.fim_de_R4_sobre_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8014/8047] Ran Gieseking.FimDeR4:irArts
+⚠ [8015/8047] Built Gieseking.TrianguloIdeal (99s)
+warning: Gieseking/TrianguloIdeal.lean:12:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TrianguloIdeal.lean:14:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TrianguloIdeal.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TrianguloIdeal.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Gieseking/TrianguloIdeal.lean:36:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TrianguloIdeal.lean:73:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TrianguloIdeal.lean:81:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TrianguloIdeal.lean:89:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TrianguloIdeal.lean:106:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TrianguloIdeal.lean:137:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TrianguloIdeal.lean:163:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: Gieseking/TrianguloIdeal.lean:172:0: 'TrianguloIdeal.area_do_triangulo_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8016/8047] Ran Gieseking.TrianguloIdeal:irArts
+⚠ [8017/8047] Built Gieseking.EspelhoDoG (99s)
+warning: Gieseking/EspelhoDoG.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/EspelhoDoG.lean:18:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/EspelhoDoG.lean:20:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/EspelhoDoG.lean:21:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/EspelhoDoG.lean:22:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/EspelhoDoG.lean:25:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/EspelhoDoG.lean:27:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/EspelhoDoG.lean:28:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/EspelhoDoG.lean:29:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/EspelhoDoG.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Gieseking/EspelhoDoG.lean:58:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/EspelhoDoG.lean:97:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/EspelhoDoG.lean:98:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/EspelhoDoG.lean:113:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/EspelhoDoG.lean:166:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/EspelhoDoG.lean:167:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/EspelhoDoG.lean:194:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/EspelhoDoG.lean:243:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: Gieseking/EspelhoDoG.lean:275:0: 'EspelhoDoG.pedagio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/EspelhoDoG.lean:276:0: 'EspelhoDoG.irracional_pelo_espelho' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/EspelhoDoG.lean:277:0: 'EspelhoDoG.hessiana_orlada_em_sessenta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/EspelhoDoG.lean:278:0: 'EspelhoDoG.troca_de_apery_zeta2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/EspelhoDoG.lean:279:0: 'EspelhoDoG.apery_zeta2_fecha' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/EspelhoDoG.lean:280:0: 'EspelhoDoG.apery_zeta3_fecha' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8018/8047] Ran Gieseking.EspelhoDoG:irArts
+⚠ [8019/8047] Built Gieseking.Condicionais (8.0s)
+warning: Gieseking/Condicionais.lean:9:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Condicionais.lean:12:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Condicionais.lean:13:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Condicionais.lean:14:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Condicionais.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Condicionais.lean:17:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Condicionais.lean:18:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Condicionais.lean:21:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Condicionais.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Gieseking/Condicionais.lean:31:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Condicionais.lean:38:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Condicionais.lean:58:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Condicionais.lean:74:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: Gieseking/Condicionais.lean:116:0: 'Condicionais.G_sobre_raiz3_irracional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/Condicionais.lean:117:0: 'Condicionais.G_irracional_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/Condicionais.lean:118:0: 'Condicionais.ponto_fixo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/Condicionais.lean:119:0: 'Condicionais.giro_ordem_tres' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8020/8047] Ran Gieseking.Condicionais:irArts
+⚠ [8021/8047] Built Gieseking.Clausen (9.5s)
+warning: Gieseking/Clausen.lean:13:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:16:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:18:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Gieseking/Clausen.lean:36:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:64:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:84:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Gieseking/Clausen.lean:90:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Gieseking/Clausen.lean:84:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:90:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:92:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:98:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:133:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:243:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:244:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:265:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:267:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:346:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:369:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:377:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:385:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:392:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:400:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:418:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:420:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:479:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:487:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:488:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:496:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:512:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:520:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:530:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/Clausen.lean:539:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: Gieseking/Clausen.lean:563:0: 'BibliotecaDoG.Cl2_duplicacao' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/Clausen.lean:564:0: 'BibliotecaDoG.G_e_Clausen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/Clausen.lean:565:0: 'BibliotecaDoG.par_do_espelho' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/Clausen.lean:566:0: 'BibliotecaDoG.parte_real_sessenta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/Clausen.lean:567:0: 'BibliotecaDoG.formula_de_euler_do_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/Clausen.lean:568:0: 'BibliotecaDoG.Li2_em_menos_um' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/Clausen.lean:569:0: 'BibliotecaDoG.Cl2_continua' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/Clausen.lean:570:0: 'BibliotecaDoG.Li2_continuo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/Clausen.lean:571:0: 'BibliotecaDoG.Li2_menos_um' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/Clausen.lean:572:0: 'BibliotecaDoG.Li2_no_ponto_do_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/Clausen.lean:573:0: 'BibliotecaDoG.hexagono_do_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/Clausen.lean:574:0: 'BibliotecaDoG.quadrado_de_Catalan' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/Clausen.lean:575:0: 'BibliotecaDoG.Cl2_triplicacao' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/Clausen.lean:576:0: 'BibliotecaDoG.dodecagono_trinta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/Clausen.lean:577:0: 'BibliotecaDoG.Li2_no_dodecagono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/Clausen.lean:578:0: 'BibliotecaDoG.Li2_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8022/8047] Ran Gieseking.Clausen:irArts
+⚠ [8023/8047] Built Gieseking.LiDoisFora (11s)
+warning: Gieseking/LiDoisFora.lean:11:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/LiDoisFora.lean:14:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/LiDoisFora.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/LiDoisFora.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Gieseking/LiDoisFora.lean:30:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/LiDoisFora.lean:36:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Gieseking/LiDoisFora.lean:90:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/LiDoisFora.lean:124:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Gieseking/LiDoisFora.lean:106:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/LiDoisFora.lean:115:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/LiDoisFora.lean:193:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Gieseking/LiDoisFora.lean:205:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/LiDoisFora.lean:207:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/LiDoisFora.lean:222:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/LiDoisFora.lean:248:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/LiDoisFora.lean:257:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/LiDoisFora.lean:270:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/LiDoisFora.lean:275:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/LiDoisFora.lean:289:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/LiDoisFora.lean:295:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: Gieseking/LiDoisFora.lean:303:0: 'LiDoisFora.F_e_Li2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/LiDoisFora.lean:304:0: 'LiDoisFora.F_derivada_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/LiDoisFora.lean:305:0: 'LiDoisFora.F_e_Li2_no_disco_fechado' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/LiDoisFora.lean:306:0: 'LiDoisFora.derivada_no_circulo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/LiDoisFora.lean:307:0: 'LiDoisFora.derivada_Clausen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/LiDoisFora.lean:308:0: 'LiDoisFora.margem_zera_em_sessenta' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8024/8047] Ran Gieseking.LiDoisFora:irArts
+⚠ [8025/8047] Built Gieseking.SerieRapida (16s)
+warning: Gieseking/SerieRapida.lean:14:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieRapida.lean:16:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieRapida.lean:19:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieRapida.lean:20:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieRapida.lean:21:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieRapida.lean:23:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieRapida.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Gieseking/SerieRapida.lean:51:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieRapida.lean:59:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Gieseking/SerieRapida.lean:83:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieRapida.lean:89:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieRapida.lean:92:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieRapida.lean:94:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieRapida.lean:118:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieRapida.lean:168:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieRapida.lean:179:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieRapida.lean:180:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieRapida.lean:208:2: The following tactic starts with 2 goals and ends with 2 goals, 1 of which is not operated on.
+  funext k
+Please focus on the current goal, for instance using `·` (typed as "\.").
+
+Note: This linter can be disabled with `set_option linter.style.multiGoal false`
+warning: Gieseking/SerieRapida.lean:209:2: The following tactic starts with 2 goals and ends with 2 goals, 1 of which is not operated on.
+  simp only [Function.comp_apply]
+Please focus on the current goal, for instance using `·` (typed as "\.").
+
+Note: This linter can be disabled with `set_option linter.style.multiGoal false`
+warning: Gieseking/SerieRapida.lean:210:2: The following tactic starts with 2 goals and ends with 2 goals, 1 of which is not operated on.
+  have e : (I * (x : ℂ)) ^ (2 * k + 1) = I * ((-1) ^ k * (x : ℂ) ^ (2 * k + 1)) :=
+    by
+    rw [pow_succ, pow_mul, mul_pow, I_sq]
+    ring
+Please focus on the current goal, for instance using `·` (typed as "\.").
+
+Note: This linter can be disabled with `set_option linter.style.multiGoal false`
+warning: Gieseking/SerieRapida.lean:213:2: The following tactic starts with 2 goals and ends with 2 goals, 1 of which is not operated on.
+  have e' :
+    I * ((-1) ^ k * (x : ℂ) ^ (2 * k + 1)) / ((2 * k + 1 : ℕ) : ℂ) ^ 2 =
+      (((-1 : ℝ) ^ k * x ^ (2 * k + 1) / ((2 * k + 1 : ℕ) : ℝ) ^ 2 : ℝ) : ℂ) * I :=
+    by
+    push_cast
+    ring
+Please focus on the current goal, for instance using `·` (typed as "\.").
+
+Note: This linter can be disabled with `set_option linter.style.multiGoal false`
+warning: Gieseking/SerieRapida.lean:217:2: The following tactic starts with 2 goals and ends with 1 goal, 1 of which is not operated on.
+  rw [e, e', mul_I_im, ofReal_re]
+Please focus on the current goal, for instance using `·` (typed as "\.").
+
+Note: This linter can be disabled with `set_option linter.style.multiGoal false`
+warning: Gieseking/SerieRapida.lean:188:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieRapida.lean:192:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieRapida.lean:222:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieRapida.lean:223:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieRapida.lean:225:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieRapida.lean:235:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/SerieRapida.lean:249:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [8026/8047] Ran Gieseking.SerieRapida:irArts
+⚠ [8027/8047] Built Gieseking.PicoDoG (3.8s)
+warning: Gieseking/PicoDoG.lean:10:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/PicoDoG.lean:11:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/PicoDoG.lean:12:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/PicoDoG.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/PicoDoG.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Gieseking/PicoDoG.lean:36:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/PicoDoG.lean:45:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/PicoDoG.lean:73:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [8028/8047] Ran Gieseking.PicoDoG:irArts
+⚠ [8029/8047] Built Gieseking.IntegralDaCorda (3.9s)
+warning: Gieseking/IntegralDaCorda.lean:7:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/IntegralDaCorda.lean:14:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/IntegralDaCorda.lean:16:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/IntegralDaCorda.lean:18:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/IntegralDaCorda.lean:19:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/IntegralDaCorda.lean:20:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/IntegralDaCorda.lean:21:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/IntegralDaCorda.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Gieseking/IntegralDaCorda.lean:32:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/IntegralDaCorda.lean:33:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/IntegralDaCorda.lean:40:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/IntegralDaCorda.lean:57:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/IntegralDaCorda.lean:60:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/IntegralDaCorda.lean:85:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [8030/8047] Ran Gieseking.IntegralDaCorda:irArts
+⚠ [8031/8047] Built Gieseking.MaximoDeMilnor (5.6s)
+warning: Gieseking/MaximoDeMilnor.lean:6:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MaximoDeMilnor.lean:8:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MaximoDeMilnor.lean:9:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MaximoDeMilnor.lean:10:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MaximoDeMilnor.lean:11:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MaximoDeMilnor.lean:12:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MaximoDeMilnor.lean:13:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MaximoDeMilnor.lean:16:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MaximoDeMilnor.lean:18:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MaximoDeMilnor.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Gieseking/MaximoDeMilnor.lean:43:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MaximoDeMilnor.lean:64:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MaximoDeMilnor.lean:65:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MaximoDeMilnor.lean:75:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MaximoDeMilnor.lean:79:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MaximoDeMilnor.lean:106:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: Gieseking/MaximoDeMilnor.lean:112:0: 'MaximoDeMilnor.milnor_nao_passa_de_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/MaximoDeMilnor.lean:113:0: 'MaximoDeMilnor.maximo_no_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8032/8047] Ran Gieseking.MaximoDeMilnor:irArts
+⚠ [8033/8047] Built Gieseking.MahlerDoG (6.3s)
+warning: Gieseking/MahlerDoG.lean:10:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerDoG.lean:11:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerDoG.lean:14:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerDoG.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerDoG.lean:16:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerDoG.lean:20:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerDoG.lean:22:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerDoG.lean:23:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerDoG.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Gieseking/MahlerDoG.lean:36:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerDoG.lean:42:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerDoG.lean:83:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerDoG.lean:114:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Gieseking/MahlerDoG.lean:107:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerDoG.lean:117:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerDoG.lean:135:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerDoG.lean:139:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerDoG.lean:143:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: Gieseking/MahlerDoG.lean:159:0: 'MahlerDoG.smyth' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8034/8047] Ran Gieseking.MahlerDoG:irArts
+⚠ [8035/8047] Built Gieseking.TetraedroIdeal (7.5s)
+warning: Gieseking/TetraedroIdeal.lean:11:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:12:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:16:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:19:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:20:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:21:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:22:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:28:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:29:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:31:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Gieseking/TetraedroIdeal.lean:50:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:53:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:83:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:95:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:96:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:101:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:125:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:127:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:177:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:224:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:230:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:275:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:280:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:284:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:288:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:297:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:299:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:306:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:323:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:340:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:342:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:345:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:351:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TetraedroIdeal.lean:354:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: Gieseking/TetraedroIdeal.lean:359:0: 'TetraedroIdeal.volume_do_tetraedro' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8036/8047] Ran Gieseking.TetraedroIdeal:irArts
+⚠ [8037/8047] Built Gieseking.MahlerNoToro (4.1s)
+warning: Gieseking/MahlerNoToro.lean:9:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerNoToro.lean:10:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerNoToro.lean:13:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerNoToro.lean:16:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerNoToro.lean:17:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerNoToro.lean:18:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerNoToro.lean:19:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerNoToro.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Gieseking/MahlerNoToro.lean:28:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerNoToro.lean:29:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerNoToro.lean:32:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerNoToro.lean:39:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerNoToro.lean:69:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerNoToro.lean:85:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerNoToro.lean:86:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerNoToro.lean:113:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MahlerNoToro.lean:121:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: Gieseking/MahlerNoToro.lean:127:0: 'MahlerNoToro.toro_e_iterada' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/MahlerNoToro.lean:128:0: 'MahlerNoToro.smyth_no_toro' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8038/8047] Ran Gieseking.MahlerNoToro:irArts
+⚠ [8039/8047] Built Gieseking.MilnorGeral (13s)
+warning: Gieseking/MilnorGeral.lean:9:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:10:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:11:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:14:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:16:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:17:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:18:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:19:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:22:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:23:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:24:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:27:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:28:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Gieseking/MilnorGeral.lean:61:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:72:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:73:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:85:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:107:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:115:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:136:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:138:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:194:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:209:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:239:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:242:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:251:43: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Gieseking/MilnorGeral.lean:261:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:276:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:278:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:283:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:315:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:333:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:339:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:345:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:373:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:376:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:384:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:402:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:403:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:409:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:411:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:418:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:477:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:503:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:516:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:517:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:518:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:519:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:520:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:529:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:534:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:535:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:537:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:567:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:568:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:569:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:570:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:571:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:572:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:574:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:590:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:597:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:598:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/MilnorGeral.lean:603:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: Gieseking/MilnorGeral.lean:609:0: 'MilnorGeral.volume_do_setor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/MilnorGeral.lean:610:0: 'MilnorGeral.maximo_unico' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/MilnorGeral.lean:611:0: 'MilnorGeral.milnor_montado' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/MilnorGeral.lean:612:0: 'MilnorGeral.milnor_agudo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/MilnorGeral.lean:613:0: 'MilnorGeral.milnor_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8040/8047] Ran Gieseking.MilnorGeral:irArts
+⚠ [8041/8047] Built Gieseking.TriangulosDeMilnor (10s)
+warning: Gieseking/TriangulosDeMilnor.lean:9:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:12:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:13:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:16:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:17:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:18:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:19:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:20:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:23:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:24:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:25:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:26:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:27:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:28:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:30:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:32:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:34:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:35:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:36:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:37:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:39:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Gieseking/TriangulosDeMilnor.lean:48:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:61:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:89:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:99:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:104:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:129:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:135:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:160:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:194:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:238:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:239:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:246:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:268:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Gieseking/TriangulosDeMilnor.lean:271:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Gieseking/TriangulosDeMilnor.lean:248:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:264:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:274:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:281:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:287:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:325:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:343:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:359:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:369:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:370:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:372:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:378:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:396:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:403:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:452:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Gieseking/TriangulosDeMilnor.lean:408:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:410:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:444:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:456:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:459:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:461:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:507:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:535:41: Variable name `h12` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h12
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Gieseking/TriangulosDeMilnor.lean:535:57: Variable name `h23` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h23
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Gieseking/TriangulosDeMilnor.lean:535:73: Variable name `h31` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h31
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Gieseking/TriangulosDeMilnor.lean:532:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:533:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:546:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:547:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:566:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:579:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:675:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Gieseking/TriangulosDeMilnor.lean:590:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:591:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:592:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:650:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:651:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:658:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:661:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:687:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:688:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:689:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:704:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:708:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:714:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:715:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:733:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:741:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:749:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:752:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:753:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:769:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:770:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:772:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:773:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:778:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:779:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:787:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:802:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:816:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:817:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:821:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:825:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:851:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:852:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/TriangulosDeMilnor.lean:855:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: Gieseking/TriangulosDeMilnor.lean:859:0: 'TriangulosDeMilnor.milnor_agudo_tri' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/TriangulosDeMilnor.lean:860:0: 'TriangulosDeMilnor.milnor_obtuso_tri' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/TriangulosDeMilnor.lean:861:0: 'TriangulosDeMilnor.milnor_tri' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/TriangulosDeMilnor.lean:862:0: 'TriangulosDeMilnor.milnor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/TriangulosDeMilnor.lean:863:0: 'TriangulosDeMilnor.angulo_inscrito' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/TriangulosDeMilnor.lean:864:0: 'TriangulosDeMilnor.angulos_do_triangulo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/TriangulosDeMilnor.lean:865:0: 'TriangulosDeMilnor.soma_positiva' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/TriangulosDeMilnor.lean:866:0: 'TriangulosDeMilnor.milnor_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8042/8047] Ran Gieseking.TriangulosDeMilnor:irArts
+⚠ [8043/8047] Built Gieseking.VolumeDeR4 (25s)
+warning: Gieseking/VolumeDeR4.lean:10:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:11:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:12:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:13:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:17:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:18:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:19:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:20:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:22:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:23:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:29:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:30:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:36:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:37:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:39:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:40:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:41:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Gieseking/VolumeDeR4.lean:51:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:63:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:106:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:127:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:142:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:235:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:247:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:254:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:259:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:306:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:307:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:314:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:327:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:349:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:364:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:372:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:403:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:404:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:411:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:421:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:431:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:435:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:447:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:451:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:465:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:479:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:486:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:488:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:500:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:509:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:515:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:524:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:531:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:533:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:549:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:564:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:587:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:608:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:617:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:618:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:628:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:634:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:648:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:649:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:660:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:694:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:719:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:732:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:742:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Gieseking/VolumeDeR4.lean:735:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:748:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:771:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:772:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:800:26: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Gieseking/VolumeDeR4.lean:785:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:786:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:818:31: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Gieseking/VolumeDeR4.lean:809:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:828:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Gieseking/VolumeDeR4.lean:838:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: Gieseking/VolumeDeR4.lean:843:0: 'VolumeDeR4.volume_do_fim_de_R4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/VolumeDeR4.lean:844:0: 'VolumeDeR4.volume_sobre_o_tetraedro' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/VolumeDeR4.lean:845:0: 'VolumeDeR4.volume_real_sobre_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/VolumeDeR4.lean:846:0: 'VolumeDeR4.volume_fechado' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/VolumeDeR4.lean:847:0: 'VolumeDeR4.volume_em_arctan' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/VolumeDeR4.lean:848:0: 'VolumeDeR4.volume_sobre_pi_transcendente' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/VolumeDeR4.lean:849:0: 'VolumeDeR4.vertices_regulares' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/VolumeDeR4.lean:850:0: 'VolumeDeR4.base_e_tetraedro' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/VolumeDeR4.lean:851:0: 'VolumeDeR4.fatia_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/VolumeDeR4.lean:852:0: 'VolumeDeR4.camada_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/VolumeDeR4.lean:853:0: 'VolumeDeR4.camada_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/VolumeDeR4.lean:854:0: 'VolumeDeR4.camada_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/VolumeDeR4.lean:855:0: 'VolumeDeR4.ponta_kappa' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/VolumeDeR4.lean:856:0: 'VolumeDeR4.angulo_um' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/VolumeDeR4.lean:857:0: 'VolumeDeR4.angulo_dois' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/VolumeDeR4.lean:858:0: 'VolumeDeR4.camada_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/VolumeDeR4.lean:859:0: 'VolumeDeR4.tau_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gieseking/VolumeDeR4.lean:860:0: 'VolumeDeR4.deriv_Gz' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8044/8047] Ran Gieseking.VolumeDeR4:irArts
+⚠ [8045/8047] Built Gieseking (2.8s)
+⚠ [8046/8047] Ran Gieseking:irArts
+Build completed successfully (8047 jobs).
